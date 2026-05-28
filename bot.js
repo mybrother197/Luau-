@@ -60,12 +60,13 @@ async function deployCommands() {
   try {
     console.log('Deploying slash commands...');
     
+    // 글로벌 커맨드로 배포 (권한 필요 없음)
     await rest.put(
-      Routes.applicationGuildCommands(process.env.CLIENT_ID, process.env.GUILD_ID),
+      Routes.applicationCommands(process.env.CLIENT_ID),
       { body: commands.map(cmd => cmd.toJSON()) }
     );
 
-    console.log('Commands deployed successfully!');
+    console.log('✅ Commands deployed successfully! (권한 필요 없음)');
   } catch (error) {
     console.error('Error deploying commands:', error);
   }

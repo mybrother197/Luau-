@@ -67,14 +67,15 @@ npm install
    ```
    DISCORD_TOKEN=your_bot_token_here
    CLIENT_ID=your_app_id_here
-   GUILD_ID=your_test_server_id_here
    ```
+   
+   ✅ **이제 GUILD_ID는 필요 없습니다!** (글로벌 커맨드 사용)
 
-4. **Set Bot Permissions:**
-   - In Developer Portal, go to OAuth2 > URL Generator
-   - Select scopes: `bot`, `applications.commands`
-   - Select permissions: `Send Messages`, `Read Messages/View Channels`, `Attach Files`, `Use Slash Commands`
-   - Copy the generated URL and open it to invite bot to your server
+4. **Bot 권한 (선택사항):**
+   - 기본적으로 권한 없이도 완벽하게 작동합니다
+   - 더 나은 경험을 원하면:
+   - OAuth2 > URL Generator에서 `bot` scope 추가
+   - 선택적 permissions 추가 가능
 
 5. **Start the bot:**
 ```bash

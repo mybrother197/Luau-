@@ -24,23 +24,23 @@ This installs:
 ```
 DISCORD_TOKEN=your_token_from_step_2
 CLIENT_ID=your_app_id (found in General Information)
-GUILD_ID=your_server_id (right-click server → Copy Server ID)
 ```
 
-### 4. Set Bot Permissions
+✅ **이제 GUILD_ID가 필요 없습니다!** (글로벌 커맨드 사용)
 
-In Developer Portal:
-1. Go to OAuth2 → URL Generator
-2. Select scopes: `bot` and `applications.commands`
-3. Select permissions:
-   - ✓ Send Messages
-   - ✓ Embed Links
-   - ✓ Attach Files
-   - ✓ Use Slash Commands
-   - ✓ Read Message History
+### 4. Bot 권한 설정 (옵션 - 권한 없이도 작동)
 
-4. Copy the generated URL
-5. Paste in browser to invite bot to your server
+더 나은 경험을 원하면 (선택사항):
+1. OAuth2 → URL Generator
+2. Scopes: `bot` and `applications.commands`
+3. Permissions (옵션):
+   - Send Messages
+   - Embed Links
+   - Attach Files
+
+4. URL 복사 후 브라우저에서 열기
+
+**⚠️ 권한 없이도 완벽하게 작동합니다!**
 
 ### 5. Start Bot
 ```bash
@@ -52,17 +52,16 @@ You should see:
 🚀 Luau Obfuscator Bot starting...
 TOKEN: ✓ Loaded
 CLIENT_ID: ✓ Loaded
-GUILD_ID: ✓ Loaded
 ✓ Bot logged in as LuauObfuscator#1234
 Deploying slash commands...
-Commands deployed successfully!
+✅ Commands deployed successfully! (권한 필요 없음)
 ```
 
 ### 6. Test in Discord
 
-In your test server:
-- Type `/obfuscate` and press tab
-- Or type `/verify` and press tab
+**어느 서버에서든 사용 가능:**
+- Type `/obfuscate` 및 `/verify` 명령어 사용 가능
+- 모든 서버에서 작동!
 
 ✅ Done! Bot is ready to use.
 
@@ -75,14 +74,8 @@ In your test server:
 **Application ID (CLIENT_ID):**
 - Developer Portal → Your App → General Information → Application ID
 
-**Guild ID (GUILD_ID):**
-1. Enable Developer Mode in Discord (User Settings → Advanced → Developer Mode)
-2. Right-click any server
-3. Click "Copy Server ID"
-
-**Your User ID (optional):**
-- Right-click your name/profile
-- Click "Copy User ID"
+**그게 끝입니다!** 
+- ✅ GUILD_ID는 더 이상 필요하지 않습니다!
 
 ### Fixing Common Issues
 
@@ -91,9 +84,9 @@ In your test server:
 Error: Commands deployed successfully! (but no commands show)
 ```
 **Solution:**
-- Ensure `GUILD_ID` is correct
-- Try `/` to force reload
-- Check bot has "applications.commands" permission
+- 봇이 서버에 초대되었는지 확인
+- `/` 키를 눌러서 명령어 새로고침
+- 5분 정도 기다리기
 
 #### "Invalid token" error
 ```
