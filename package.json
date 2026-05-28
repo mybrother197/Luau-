@@ -1,0 +1,20 @@
+{
+  "name": "luau-obfuscator-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot for obfuscating Luau code with advanced techniques",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.0",
+    "dotenv": "^16.3.1",
+    "luaparse": "^0.3.1"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
